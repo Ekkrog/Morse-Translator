@@ -1,0 +1,125 @@
+/* style.css */
+body {
+    padding-top: 60px;
+    font-family: "Cormorant Garamond", serif;
+    background: url("./morse.png") center/cover fixed;
+    color: #f3e4c8;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top,rgba(255,170,70,.15),rgba(0,0,0,.85));
+    backdrop-filter: blur(3px);
+    z-index: -1;
+}
+
+h1{
+    color:#d8a34d;
+    font-size:3.5rem;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    text-shadow: 0 0 5px #000, 0 0 15px rgba(255,170,70,.5);
+    margin-bottom:40px;
+}
+
+p {
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #978e8e;
+}
+
+input {
+    width: 80%;
+    max-width: 500px;
+    padding: 18px 20px;
+    font-size: 1.3rem;
+}
+
+#traducteur{
+    width:min(900px,90%);
+    margin:40px auto;
+    padding:10px;
+    background:rgba(25, 18, 12, 0.534);
+    border:3px solid #b6843b;
+    border-radius:20px;
+}
+
+#toMorse,
+#toTexte{
+    width: 90%;
+    max-width: 700px;
+    padding: 10px;
+    margin:10px 0;
+    border:none;
+    box-shadow:none;
+    text-align: center;
+    min-height: 220px;
+}
+
+#toMorse p,
+#toTexte p {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 5px 0;
+    font-size: 2rem;
+    text-align: left;
+}
+
+#toMorse input,
+#toTexte input {
+    width: 100%;
+    max-width: 300px;
+    background-color: #a176306b;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+#toMorse button,
+#toTexte button {
+    width: auto;
+    min-width: 140px;
+}
+
+#toMorse p:last-child,
+#toTexte p:last-child {
+    font-size: 1.5rem;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    min-height: 50px;
+    width: 100%;
+}
+
+button {
+    padding: 16px 30px;
+    font-size: 1.3rem;
+    min-width: 220px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+
+p:last-child {
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+    color: #f3e4c8;
+    font-family: "Courier New", monospace;
+}
+
