@@ -44,6 +44,21 @@ input {
     font-size: 1.3rem;
 }
 
+button {
+    padding: 16px 30px;
+    font-size: 1.3rem;
+    min-width: 220px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+}
+
 #traducteur{
     width:min(900px,90%);
     margin:40px auto;
@@ -90,35 +105,25 @@ input {
     min-width: 140px;
 }
 
+#toMorse p:first-child,
+#toTexte p:first-child {
+    text-align: center;
+    max-width: 100%;
+    font-size: 2.2rem;
+    color: #d8a34d;
+    margin-bottom: 20px;
+}
+
 #toMorse p:last-child,
 #toTexte p:last-child {
     font-size: 1.5rem;
     padding: 10px;
-    display: flex;
-    justify-content: flex-start;
+    display: block;
+    text-align: left;
     min-height: 50px;
     width: 100%;
-}
-
-button {
-    padding: 16px 30px;
-    font-size: 1.3rem;
-    min-width: 220px;
-}
-
-form {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-}
-
-
-p:last-child {
+    max-width: 500px;
     margin-top: 20px;
-    text-align: center;
-    width: 100%;
     color: #f3e4c8;
     font-family: "Courier New", monospace;
 }

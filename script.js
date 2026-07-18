@@ -88,6 +88,10 @@ export const translateMorseCharacter = (code) => {
         return ","
     }
 
+    if (code === "/") {
+        return " "
+    }
+
     const morseToLatin = {
         "-": "T",
         "--": "M",
