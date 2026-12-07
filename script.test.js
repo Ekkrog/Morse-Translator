@@ -16,7 +16,7 @@ describe("translateLatinCharacter", () => {
 
 describe("encodage", () => {
     it("convertit texte en morse", () => {
-        expect(encodage("Hello, world")).toBe(".... . .-.. .-.. --- ? / .-- --- .-. .-.. -..")
+        expect(encode("Hello, world")).toBe(".... . .-.. .-.. --- ? / .-- --- .-. .-.. -..")
     })
 })
 
